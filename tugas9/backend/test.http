@@ -1,0 +1,16 @@
+### 1. Ambil semua data inventaris
+GET http://localhost:3000/api/inventaris
+
+### 2. Ambil detail 1 barang berdasarkan ID
+GET http://localhost:3000/api/inventaris/2
+
+### 3. Tambah barang inventaris baru
+POST http://localhost:3000/api/inventaris
+Content-Type: application/json
+
+{
+  "nama": "Router TP-Link Archer",
+  "kategori": "Router",
+  "jumlah": 5,
+  "kondisi": "Baik"
+}
